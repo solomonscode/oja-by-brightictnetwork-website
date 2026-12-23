@@ -5,7 +5,7 @@ const features = [
   { icon: ShoppingBag, title: 'Store or simple website', status: 'Prototype', body: 'Sell products with a cart, or run a simple business page that collects enquiries.' },
   { icon: Tag, title: 'Product catalogue with Naira prices', status: 'Prototype', body: 'List what you sell with clear prices in Naira, so customers stop asking “how much?”.' },
   { icon: MessageCircle, title: 'Orders and enquiries to WhatsApp', status: 'Prototype', body: 'Each order opens a pre-filled WhatsApp chat with the items and total.' },
-  { icon: ServerCog, title: 'Hosting handled for you', status: 'Coming next', body: 'Managed hosting and renewals are planned for this feature.' },
+  { icon: ServerCog, title: 'Hosting handled for you', status: 'Included with your store', body: 'Your Oja store link is hosted for you, with no separate hosting account to manage.' },
   { icon: Inbox, title: 'Order inbox and order statuses', status: 'Coming next', body: 'See every order in one place and mark it contacted, completed or cancelled.' },
   { icon: Globe, title: 'Connect your own domain', status: 'Coming next', body: 'Connect a domain you own when this option launches.' },
   { icon: CreditCard, title: 'Online payments', status: 'Coming next', body: 'Let customers pay online. Until then, payment is arranged with you on WhatsApp.' },

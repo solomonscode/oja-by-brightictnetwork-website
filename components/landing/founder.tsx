@@ -19,7 +19,7 @@ export function Founder() {
       </blockquote>
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex flex-col">
-          <span className="font-heading text-lg font-semibold">Oluwagbenga Adeboye</span>
+          <span className="font-heading text-lg font-semibold">Oluwagbenga Solomon Adeboye</span>
           <span className="text-sm text-muted-foreground">Founder, Bright ICT Network, Lagos, Nigeria</span>
         </div>
         <a

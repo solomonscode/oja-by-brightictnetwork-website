@@ -4,7 +4,7 @@ const rows: { label: string; values: [string, string, string] }[] = [
   { label: 'One shareable store link', values: ['No', 'Yes', 'Yes'] },
   { label: 'Product catalogue with prices', values: ['Posts expire after 24 hours', 'Yes', 'Yes'] },
   { label: 'Organised WhatsApp orders', values: ['No, scattered across chats', 'Only if built in', 'Yes, pre-filled order messages'] },
-  { label: 'Hosting handled', values: ['Not needed', 'Varies by provider', 'Coming next'] },
+  { label: 'Hosting handled', values: ['Not needed', 'Varies by provider', 'Yes, handled for you'] },
   { label: 'Developer needed', values: ['No', 'Depends on the project', 'No'] },
   { label: 'Commissions for WhatsApp orders', values: ['None', 'None', '0%'] },
 ]

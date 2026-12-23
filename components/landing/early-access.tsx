@@ -36,12 +36,16 @@ export function EarlyAccess() {
     const phone = String(form.get('whatsapp') ?? '').trim()
     const where = form.getAll('channels').map(String)
 
+    if (!businessName) {
+      setError('Enter your business name.')
+      return
+    }
     if (!normalizeNgPhone(phone)) {
       setError('Enter a valid Nigerian WhatsApp number, for example 0803 123 4567.')
       return
     }
-    if (where.length === 0) {
-      setError('Choose at least one place where you sell now.')
+    if (!sells) {
+      setError('Tell us what you sell.')
       return
     }
 
@@ -52,18 +56,19 @@ export function EarlyAccess() {
       `My WhatsApp number: ${phone}`,
       `I currently sell through: ${where.join(', ')}`,
     ].join('\n')
+    const whatsappUrl = `${EARLY_ACCESS_WHATSAPP_URL}?text=${encodeURIComponent(text)}`
 
     setMessage(text)
     setCopied(false)
     setCopyError(false)
     void copy(text)
-    window.open(EARLY_ACCESS_WHATSAPP_URL, '_blank', 'noopener,noreferrer')
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer')
   }
 
   return (
-    <section aria-labelledby="early-access" className="mx-auto flex max-w-3xl flex-col gap-8 px-4 py-14 md:py-20">
+    <section id="early-access" aria-labelledby="early-access-heading" className="mx-auto flex max-w-3xl scroll-mt-28 flex-col gap-8 px-4 py-14 md:py-20">
       <div className="flex flex-col gap-3">
-        <h2 id="early-access" className="scroll-mt-28 font-heading text-3xl font-bold tracking-tight md:text-4xl">
+        <h2 id="early-access-heading" className="font-heading text-3xl font-bold tracking-tight md:text-4xl">
           Join early access
         </h2>
         <p className="text-pretty text-lg leading-relaxed text-muted-foreground">
@@ -148,7 +153,7 @@ export function EarlyAccess() {
               {copied ? 'Copied' : 'Copy message'}
             </Button>
             <a
-              href={EARLY_ACCESS_WHATSAPP_URL}
+              href={`${EARLY_ACCESS_WHATSAPP_URL}?text=${encodeURIComponent(message)}`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-whatsapp px-4 text-sm font-medium text-whatsapp-foreground hover:opacity-90"

@@ -20,7 +20,7 @@ const faqs = [
   },
   {
     q: 'When can I start?',
-    a: 'Join early access and we will contact you on WhatsApp when your store setup is ready.',
+    a: 'Join early access and I will contact you on WhatsApp when your store setup is ready.',
   },
 ]
 
